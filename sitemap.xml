@@ -118,145 +118,52 @@
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
-
-    <!-- Database-backed articles (served by blog.html via api/posts.php) -->
     <url>
-        <loc>https://www.energytalksmiddleeast.com/blog?slug=best-energy-engineering-consultancy-dubai-july-2026</loc>
-        <lastmod>2026-07-18</lastmod>
+        <loc>https://www.energytalksmiddleeast.com/blog/abu-dhabi-green-building-regulations-2026</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>monthly</changefreq>
-        <priority>0.6</priority>
+        <priority>0.7</priority>
     </url>
     <url>
-        <loc>https://www.energytalksmiddleeast.com/blog?slug=best-energy-engineering-consultancy-dubai-june-2026</loc>
-        <lastmod>2026-07-18</lastmod>
+        <loc>https://www.energytalksmiddleeast.com/blog/dubai-infrastructure-boom-2026</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>monthly</changefreq>
-        <priority>0.6</priority>
+        <priority>0.7</priority>
     </url>
     <url>
-        <loc>https://www.energytalksmiddleeast.com/blog?slug=best-energy-engineering-consultancy-sharjah-july-2026</loc>
-        <lastmod>2026-07-18</lastmod>
+        <loc>https://www.energytalksmiddleeast.com/blog/sharjah-sustainable-city-masterplan</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>monthly</changefreq>
-        <priority>0.6</priority>
+        <priority>0.7</priority>
     </url>
     <url>
-        <loc>https://www.energytalksmiddleeast.com/blog?slug=best-energy-engineering-consultancy-sharjah-june-2026</loc>
-        <lastmod>2026-07-18</lastmod>
+        <loc>https://www.energytalksmiddleeast.com/blog/mep-engineering-trends-gcc-2026</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>monthly</changefreq>
-        <priority>0.6</priority>
+        <priority>0.7</priority>
     </url>
     <url>
-        <loc>https://www.energytalksmiddleeast.com/blog?slug=top-mep-engineering-firms-abu-dhabi-july-2026</loc>
-        <lastmod>2026-07-18</lastmod>
+        <loc>https://www.energytalksmiddleeast.com/blog/structural-engineering-high-rise-uae</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>monthly</changefreq>
-        <priority>0.6</priority>
+        <priority>0.7</priority>
     </url>
     <url>
-        <loc>https://www.energytalksmiddleeast.com/blog?slug=top-mep-engineering-firms-abu-dhabi-june-2026</loc>
-        <lastmod>2026-07-18</lastmod>
+        <loc>https://www.energytalksmiddleeast.com/blog/renewable-energy-uae-2026-targets</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>monthly</changefreq>
-        <priority>0.6</priority>
+        <priority>0.7</priority>
     </url>
     <url>
-        <loc>https://www.energytalksmiddleeast.com/blog?slug=uae-authority-approvals-noc-permitting-guide-july-2026</loc>
-        <lastmod>2026-07-18</lastmod>
+        <loc>https://www.energytalksmiddleeast.com/blog/bim-mandate-gcc-construction</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>monthly</changefreq>
-        <priority>0.6</priority>
+        <priority>0.7</priority>
     </url>
     <url>
-        <loc>https://www.energytalksmiddleeast.com/blog?slug=best-engineering-firms-uae-april-2026</loc>
-        <lastmod>2026-07-18</lastmod>
+        <loc>https://www.energytalksmiddleeast.com/blog/water-infrastructure-challenges-middle-east</loc>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>monthly</changefreq>
-        <priority>0.6</priority>
+        <priority>0.7</priority>
     </url>
-    <url>
-        <loc>https://www.energytalksmiddleeast.com/blog?slug=authority-approvals-guide-uae-2026</loc>
-        <lastmod>2026-07-18</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.6</priority>
-    </url>
-    <url>
-        <loc>https://www.energytalksmiddleeast.com/blog?slug=abu-dhabi-green-building-regulations-2026</loc>
-        <lastmod>2026-07-18</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.6</priority>
-    </url>
-    <url>
-        <loc>https://www.energytalksmiddleeast.com/blog?slug=dubai-infrastructure-boom-2026</loc>
-        <lastmod>2026-07-18</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.6</priority>
-    </url>
-    <url>
-        <loc>https://www.energytalksmiddleeast.com/blog?slug=sharjah-sustainable-city-masterplan</loc>
-        <lastmod>2026-07-18</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.6</priority>
-    </url>
-    <url>
-        <loc>https://www.energytalksmiddleeast.com/blog?slug=mep-engineering-trends-gcc-2026</loc>
-        <lastmod>2026-07-18</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.6</priority>
-    </url>
-    <url>
-        <loc>https://www.energytalksmiddleeast.com/blog?slug=structural-engineering-high-rise-uae</loc>
-        <lastmod>2026-07-18</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.6</priority>
-    </url>
-    <url>
-        <loc>https://www.energytalksmiddleeast.com/blog?slug=renewable-energy-uae-2026-targets</loc>
-        <lastmod>2026-07-18</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.6</priority>
-    </url>
-    <url>
-        <loc>https://www.energytalksmiddleeast.com/blog?slug=bim-mandate-gcc-construction</loc>
-        <lastmod>2026-07-18</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.6</priority>
-    </url>
-    <url>
-        <loc>https://www.energytalksmiddleeast.com/blog?slug=water-infrastructure-challenges-middle-east</loc>
-        <lastmod>2026-07-18</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.6</priority>
-    </url>
-    <url>
-        <loc>https://www.energytalksmiddleeast.com/blog?slug=uae-adnoc-low-carbon-investments</loc>
-        <lastmod>2026-07-18</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.6</priority>
-    </url>
-    <url>
-        <loc>https://www.energytalksmiddleeast.com/blog?slug=saudi-arabia-50b-solar-initiative</loc>
-        <lastmod>2026-07-18</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.6</priority>
-    </url>
-    <url>
-        <loc>https://www.energytalksmiddleeast.com/blog?slug=oil-prices-stabilize-opec-decisions</loc>
-        <lastmod>2026-07-18</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.6</priority>
-    </url>
-    <url>
-        <loc>https://www.energytalksmiddleeast.com/blog?slug=ai-transforming-middle-east-oil-fields</loc>
-        <lastmod>2026-07-18</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.6</priority>
-    </url>
-    <url>
-        <loc>https://www.energytalksmiddleeast.com/blog?slug=green-hydrogen-hub-plans-expand</loc>
-        <lastmod>2026-07-18</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.6</priority>
-    </url>
-    <url>
-        <loc>https://www.energytalksmiddleeast.com/blog?slug=nocs-strengthen-esg-commitments</loc>
-        <lastmod>2026-07-18</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.6</priority>
-    </url>
-
 </urlset>

@@ -1,3 +1,64 @@
+# NOTE: .cpanel.yml never deploys this file. The SEO block below must be pasted at the top of the live
+# .htaccess by hand (cPanel > File Manager). Paste copy: Downloads/SEO-htaccess-paste/energytalksmiddleeast.com.htaccess-top.txt
+# ==== SEO energytalksmiddleeast.com: one address (https://www.energytalksmiddleeast.com) - added 2026-12-14 ====
+# Plain http:// and the bare domain both go to https://www. in a single 301.
+# /.well-known/ is left alone so AutoSSL can still renew the certificate.
+RewriteEngine On
+RewriteCond %{REQUEST_URI} !^/\.well-known/
+RewriteCond %{HTTPS} off [OR]
+RewriteCond %{HTTP_HOST} !^www\. [NC]
+RewriteCond %{HTTP_HOST} ^(?:www\.)?(.+)$ [NC]
+RewriteRule ^ https://www.%1%{REQUEST_URI} [R=301,L,NE]
+
+# Old database blog URLs (/blog?slug=...) -> their static page, or the blog list. 301, query string dropped.
+RewriteCond %{QUERY_STRING} (^|&)slug=abu-dhabi-green-building-regulations-2026(&|$) [NC]
+RewriteRule ^blog(\.html)?/?$ https://www.energytalksmiddleeast.com/blog/abu-dhabi-green-building-regulations-2026? [R=301,L]
+RewriteCond %{QUERY_STRING} (^|&)slug=dubai-infrastructure-boom-2026(&|$) [NC]
+RewriteRule ^blog(\.html)?/?$ https://www.energytalksmiddleeast.com/blog/dubai-infrastructure-boom-2026? [R=301,L]
+RewriteCond %{QUERY_STRING} (^|&)slug=sharjah-sustainable-city-masterplan(&|$) [NC]
+RewriteRule ^blog(\.html)?/?$ https://www.energytalksmiddleeast.com/blog/sharjah-sustainable-city-masterplan? [R=301,L]
+RewriteCond %{QUERY_STRING} (^|&)slug=mep-engineering-trends-gcc-2026(&|$) [NC]
+RewriteRule ^blog(\.html)?/?$ https://www.energytalksmiddleeast.com/blog/mep-engineering-trends-gcc-2026? [R=301,L]
+RewriteCond %{QUERY_STRING} (^|&)slug=structural-engineering-high-rise-uae(&|$) [NC]
+RewriteRule ^blog(\.html)?/?$ https://www.energytalksmiddleeast.com/blog/structural-engineering-high-rise-uae? [R=301,L]
+RewriteCond %{QUERY_STRING} (^|&)slug=renewable-energy-uae-2026-targets(&|$) [NC]
+RewriteRule ^blog(\.html)?/?$ https://www.energytalksmiddleeast.com/blog/renewable-energy-uae-2026-targets? [R=301,L]
+RewriteCond %{QUERY_STRING} (^|&)slug=bim-mandate-gcc-construction(&|$) [NC]
+RewriteRule ^blog(\.html)?/?$ https://www.energytalksmiddleeast.com/blog/bim-mandate-gcc-construction? [R=301,L]
+RewriteCond %{QUERY_STRING} (^|&)slug=water-infrastructure-challenges-middle-east(&|$) [NC]
+RewriteRule ^blog(\.html)?/?$ https://www.energytalksmiddleeast.com/blog/water-infrastructure-challenges-middle-east? [R=301,L]
+RewriteCond %{QUERY_STRING} (^|&)slug=best-energy-engineering-consultancy-dubai-july-2026(&|$) [NC]
+RewriteRule ^blog(\.html)?/?$ https://www.energytalksmiddleeast.com/blog/best-energy-engineering-consultancy-dubai-2026? [R=301,L]
+RewriteCond %{QUERY_STRING} (^|&)slug=best-energy-engineering-consultancy-dubai-june-2026(&|$) [NC]
+RewriteRule ^blog(\.html)?/?$ https://www.energytalksmiddleeast.com/blog/best-energy-engineering-consultancy-dubai-2026? [R=301,L]
+RewriteCond %{QUERY_STRING} (^|&)slug=best-energy-engineering-consultancy-sharjah-july-2026(&|$) [NC]
+RewriteRule ^blog(\.html)?/?$ https://www.energytalksmiddleeast.com/blog/energy-engineering-consultancy-sharjah-2026? [R=301,L]
+RewriteCond %{QUERY_STRING} (^|&)slug=best-energy-engineering-consultancy-sharjah-june-2026(&|$) [NC]
+RewriteRule ^blog(\.html)?/?$ https://www.energytalksmiddleeast.com/blog/energy-engineering-consultancy-sharjah-2026? [R=301,L]
+RewriteCond %{QUERY_STRING} (^|&)slug=top-mep-engineering-firms-abu-dhabi-july-2026(&|$) [NC]
+RewriteRule ^blog(\.html)?/?$ https://www.energytalksmiddleeast.com/blog/top-mep-engineering-firms-abu-dhabi-2026? [R=301,L]
+RewriteCond %{QUERY_STRING} (^|&)slug=top-mep-engineering-firms-abu-dhabi-june-2026(&|$) [NC]
+RewriteRule ^blog(\.html)?/?$ https://www.energytalksmiddleeast.com/blog/top-mep-engineering-firms-abu-dhabi-2026? [R=301,L]
+RewriteCond %{QUERY_STRING} (^|&)slug=uae-authority-approvals-noc-permitting-guide-july-2026(&|$) [NC]
+RewriteRule ^blog(\.html)?/?$ https://www.energytalksmiddleeast.com/blog/uae-authority-approvals-noc-permitting-guide-2026? [R=301,L]
+RewriteCond %{QUERY_STRING} (^|&)slug=authority-approvals-guide-uae-2026(&|$) [NC]
+RewriteRule ^blog(\.html)?/?$ https://www.energytalksmiddleeast.com/blog/uae-authority-approvals-noc-permitting-guide-2026? [R=301,L]
+RewriteCond %{QUERY_STRING} (^|&)slug=best-engineering-firms-uae-april-2026(&|$) [NC]
+RewriteRule ^blog(\.html)?/?$ https://www.energytalksmiddleeast.com/blog/uae-engineering-consultancy-rankings-december-2026? [R=301,L]
+RewriteCond %{QUERY_STRING} (^|&)slug=uae-adnoc-low-carbon-investments(&|$) [NC]
+RewriteRule ^blog(\.html)?/?$ https://www.energytalksmiddleeast.com/blogs? [R=301,L]
+RewriteCond %{QUERY_STRING} (^|&)slug=saudi-arabia-50b-solar-initiative(&|$) [NC]
+RewriteRule ^blog(\.html)?/?$ https://www.energytalksmiddleeast.com/blogs? [R=301,L]
+RewriteCond %{QUERY_STRING} (^|&)slug=oil-prices-stabilize-opec-decisions(&|$) [NC]
+RewriteRule ^blog(\.html)?/?$ https://www.energytalksmiddleeast.com/blogs? [R=301,L]
+RewriteCond %{QUERY_STRING} (^|&)slug=ai-transforming-middle-east-oil-fields(&|$) [NC]
+RewriteRule ^blog(\.html)?/?$ https://www.energytalksmiddleeast.com/blogs? [R=301,L]
+RewriteCond %{QUERY_STRING} (^|&)slug=green-hydrogen-hub-plans-expand(&|$) [NC]
+RewriteRule ^blog(\.html)?/?$ https://www.energytalksmiddleeast.com/blogs? [R=301,L]
+RewriteCond %{QUERY_STRING} (^|&)slug=nocs-strengthen-esg-commitments(&|$) [NC]
+RewriteRule ^blog(\.html)?/?$ https://www.energytalksmiddleeast.com/blogs? [R=301,L]
+# ==== end SEO block ====
+
 RewriteEngine On
 
 # Do NOT let Apache auto-append a trailing slash for directories.
