@@ -34,7 +34,7 @@
     </url>
     <url>
         <loc>https://www.energytalksmiddleeast.com/blogs</loc>
-        <lastmod>2026-12-16</lastmod>
+        <lastmod>2026-12-17</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -46,6 +46,12 @@
     </url>
 
     <!-- Static blog articles -->
+    <url>
+        <loc>https://www.energytalksmiddleeast.com/blog/green-hydrogen-uae-2026</loc>
+        <lastmod>2026-12-17</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
     <url>
         <loc>https://www.energytalksmiddleeast.com/blog/uae-solar-battery-storage-grid-stability-2026</loc>
         <lastmod>2026-12-17</lastmod>
