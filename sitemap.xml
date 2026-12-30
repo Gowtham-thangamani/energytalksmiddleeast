@@ -34,7 +34,7 @@
     </url>
     <url>
         <loc>https://www.energytalksmiddleeast.com/blogs</loc>
-        <lastmod>2026-12-24</lastmod>
+        <lastmod>2026-12-25</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -46,6 +46,12 @@
     </url>
 
     <!-- Static blog articles -->
+    <url>
+        <loc>https://www.energytalksmiddleeast.com/blog/adnoc-drilling-drill-to-operate-contract-2026</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
     <url>
         <loc>https://www.energytalksmiddleeast.com/blog/oman-white-hydrogen-exploration-bid-round-2027</loc>
         <lastmod>2026-12-24</lastmod>
